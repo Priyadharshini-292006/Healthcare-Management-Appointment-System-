@@ -1,0 +1,125 @@
+* {
+ box-sizing: border-box;
+}
+
+.list-container {
+ width: min(1200px, calc(100% - 32px));
+ margin: 40px auto;
+ padding: 30px;
+ background: #ffffff;
+ border-radius: 16px;
+ box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.list-container h2 {
+ margin: 0 0 25px;
+ color: #173b63;
+ font-size: 32px;
+}
+
+.filters-row {
+ display: flex;
+ gap: 25px;
+ margin-bottom: 25px;
+ flex-wrap: wrap;
+}
+
+.filters-row label {
+ color: #56708c;
+ font-weight: 600;
+}
+
+.filters-row select {
+ display: block;
+ min-width: 220px;
+ margin-top: 8px;
+ padding: 10px 14px;
+ border: 1px solid #d8e0e8;
+ border-radius: 8px;
+ background: #ffffff;
+ font-size: 15px;
+}
+
+.table-wrapper {
+ width: 100%;
+ overflow-x: auto;
+}
+
+.appointments-table {
+ width: 100%;
+ min-width: 850px;
+ border-collapse: collapse;
+}
+
+.appointments-table th,
+.appointments-table td {
+ padding: 14px;
+ border-bottom: 1px solid #e5e9ee;
+ text-align: left;
+}
+
+.appointments-table th {
+ background: #f1f5ff;
+ color: #173b63;
+}
+
+.empty-state {
+ padding: 40px !important;
+ color: #777;
+ text-align: center !important;
+}
+
+.status {
+ display: inline-block;
+ padding: 5px 10px;
+ border-radius: 20px;
+ font-size: 13px;
+ font-weight: 600;
+}
+
+.status-requested {
+ background: #fff3cd;
+ color: #856404;
+}
+
+.status-approved {
+ background: #d4edda;
+ color: #155724;
+}
+
+.status-rejected {
+ background: #f8d7da;
+ color: #721c24;
+}
+
+.status-completed {
+ background: #d1ecf1;
+ color: #0c5460;
+}
+
+.action-buttons {
+ display: flex;
+ gap: 8px;
+}
+
+.action-buttons button,
+.appointments-table td > button {
+ padding: 7px 12px;
+ border: 0;
+ border-radius: 6px;
+ background: #4285f4;
+ color: #ffffff;
+ font-weight: 600;
+ cursor: pointer;
+}
+
+.action-buttons button:hover,
+.appointments-table td > button:hover {
+ background: #3367d6;
+}
+
+.loading {
+ padding: 30px;
+ text-align: center;
+}
+
